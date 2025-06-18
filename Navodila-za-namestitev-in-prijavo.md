@@ -2,11 +2,10 @@
 
 Dobrodošli v sistem MariborBusi, ki omogoča dostop do avtobusnih povezav mesta Maribor. Spodnja navodila so razdeljena po vlogah:
 
-    [👤 Uporabnik](https://github.com/projectBlockchainRIT/projectMariborBusi/wiki/Navodila-za-namestitev-in-prijavo/_edit#-uporabnik)
+    * [👤 Uporabnik]
+    * [💻 Razvijalec]
+    * [🛠️ Upravitelj]
 
-    [💻 Razvijalec](https://github.com/projectBlockchainRIT/projectMariborBusi/wiki/Navodila-za-namestitev-in-prijavo/_edit#-razvijalec)
-
-    [🛠️ Upravitelj](https://github.com/projectBlockchainRIT/projectMariborBusi/wiki/Navodila-za-namestitev-in-prijavo/_edit#-upravitelj)
 
 👤 Uporabnik
 1. Dostop do sistema
