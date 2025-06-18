@@ -2,7 +2,7 @@
 
 ## 1.1 Namen projekta
 
-Projekt **M-busi** je prototip digitalnega dvojčka mestnega avtobusnega sistema v Mariboru, razvit kot del študijskega programa *Blockchain in digitalni dvojčki* na Fakulteti za računalništvo. Namen projekta je razviti sistem, ki omogoča **vizualizacijo trenutnega stanja avtobusov** (lokacija, zamude, zasedenost) in **upravljanje prometnih entitet** preko grafičnih in administrativnih orodij.
+Projekt **M-busi** je prototip digitalnega dvojčka mestnega avtobusnega sistema v Mariboru, razvit kot del študijskega programa *Blockchain in digitalni dvojčki* na Fakulteti za elektrotehniko, računalništvo in informatiko. Namen projekta je razviti sistem, ki omogoča **vizualizacijo trenutnega stanja avtobusov** (lokacija, zamude, zasedenost) in **upravljanje prometnih entitet** preko grafičnih in administrativnih orodij.
 
 ### Skupine uporabnikov:
 - **Potniki**: vpogled v zamude in zasedenost na interaktiven način.
