@@ -21,8 +21,6 @@ Po uspešni prijavi lahko:
 
 # Upravitelj
 
-🛠️ Navodila za upravitelja sistema
-
 Ta navodila so namenjena upravitelju, ki skrbi za vzdrževanje baze podatkov in urejanje podatkov prek aplikacije Data Manager.
 ⸻
 📥 1. Kloniranje repozitorija
