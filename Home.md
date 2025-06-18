@@ -24,12 +24,12 @@ Rešitev vključuje:
 ## 1.3 Funkcionalne zahteve
 
 ### Ključne funkcionalnosti:
-- ✅ Simulacija trenutne lokacije avtobusov na podlagi voznega reda.
-- ✅ Prikaz zamud in zasedenosti avtobusov/postaj.
-- ✅ Interaktivni zemljevid s postajami, linijami in avtobusi.
-- ✅ Prijava uporabnika (email, geslo) in personaliziran pogled.
-- ✅ Namizna aplikacija za scraping in administracijo entitet.
-- ✅ Shranjevanje podatkov v relacijsko bazo PostgreSQL.
+- Simulacija trenutne lokacije avtobusov na podlagi voznega reda.
+- Prikaz zamud in zasedenosti avtobusov/postaj.
+- Interaktivni zemljevid s postajami, linijami in avtobusi.
+- Prijava uporabnika (email, geslo) in personaliziran pogled.
+- Namizna aplikacija za scraping in administracijo entitet.
+- Shranjevanje podatkov v relacijsko bazo PostgreSQL.
 
 ### Sistem zahteva naslednje entitete:
 - **Line, Route, Direction, Stop** – za definicijo poti.
