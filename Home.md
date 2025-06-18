@@ -45,7 +45,7 @@ Rešitev vključuje:
     - `backend/` (Go)
     - `dashboard/` (React)
   - `PrincipiProgramskihJezikov/`
-    - `desktop/` (Kotlin Compose)
+    - `DataManagerApp/` (Kotlin Compose)
 
 ## 1.4 Slovar izrazov in kratic
 
