@@ -22,8 +22,8 @@ Po uspešni prijavi lahko:
 # Upravitelj
 
 Ta navodila so namenjena upravitelju, ki skrbi za vzdrževanje baze podatkov in urejanje podatkov prek aplikacije Data Manager.
-⸻
-📥 1. Kloniranje repozitorija
+
+## 1. Kloniranje repozitorija
 
 Najprej si prenesi (kloniraj) GitLab projekt:
 
@@ -31,7 +31,7 @@ git clone https://gitlab.com/projectBlockchainRIT/projectMariborBusi.git
 cd projectMariborBusi
 
 ⸻
-🐳 2. Zagon podatkovne baze (PostgreSQL) z Dockerjem
+## 2. Zagon podatkovne baze (PostgreSQL) z Dockerjem
 
 Premakni se v mapo spletnoProgramiranje, kjer se nahaja docker-compose.yml:
 
