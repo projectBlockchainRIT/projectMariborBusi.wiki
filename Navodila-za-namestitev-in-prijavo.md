@@ -1,9 +1,11 @@
 👤 Uporabnik
+
 1. Dostop do sistema
 
 Sistem je dostopen prek spletnega vmesnika:
 
 🔗 http://40.68.198.73:8080/v1/
+
 2. Prijava
 
     Na vstopni strani klikni Prijava.
