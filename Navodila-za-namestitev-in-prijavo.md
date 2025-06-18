@@ -2,9 +2,9 @@
 
 Dobrodošli v sistem MariborBusi, ki omogoča dostop do avtobusnih povezav mesta Maribor. Spodnja navodila so razdeljena po vlogah:
 
-    * [👤 Uporabnik]
-    * [💻 Razvijalec]
-    * [🛠️ Upravitelj]
+    * Uporabnik
+    * Razvijalec
+    * Upravitelj
 
 
 👤 Uporabnik
