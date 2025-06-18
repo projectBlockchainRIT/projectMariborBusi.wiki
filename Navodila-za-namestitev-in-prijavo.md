@@ -87,3 +87,39 @@ Po zagonu se odpre namizna aplikacija, kjer lahko:
 * Pregleduješ in urejaš podatke v bazi.
 * Nalagaš podatke iz .json datotek.
 * Izvažaš in shranjuješ spremembe.
+
+# Navodila za razvijalca
+
+Ta navodila so namenjena **razvijalcu**, ki želi zagnati celoten sistem lokalno za nadaljnji razvoj in testiranje.
+
+---
+
+## 1. Kloniranje repozitorija
+
+Najprej kloniraj projekt iz GitLaba:
+
+```
+git clone https://gitlab.com/projectBlockchainRIT/projectMariborBusi.git
+cd projectMariborBusi
+```
+
+## 2. Zagon backend strežnika in podatkovne baze
+
+Premakni se v mapo spletnoProgramiranje, kjer se nahaja docker-compose.yml:
+```
+cd spletnoProgramiranje
+```
+
+Zaženi oba servisa — backend in PostgreSQL bazo:
+```
+docker-compose up -d
+```
+
+## 3. Polnjenje baze podatkov
+
+Ko sta backend in baza zagnana, napolni bazo s podatki z uporabo skripte dataLoader.sh:
+
+```
+./dataLoader.sh
+```
+Skripta bo uvozila vse potrebne začetne podatke v bazo PostgreSQL.
