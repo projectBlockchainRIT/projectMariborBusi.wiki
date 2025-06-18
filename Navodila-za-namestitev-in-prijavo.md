@@ -18,3 +18,5 @@ Po uspešni prijavi lahko:
 * Uporabljaš napredne iskalne funkcije.
 
 Če naletiš na težavo, kontaktiraj podporo ali razvijalce.
+
+# Upravitelj
