@@ -1,4 +1,4 @@
-# 1. Uvod v specifikacije
+# 1. Projektne specifikacije
 
 ## 1.1 Namen projekta
 
