@@ -8,11 +8,11 @@ http://40.68.198.73:8080/v1/
 
 ## 2. Prijava
 
-    * Na vstopni strani klikni Prijava.
+    - Na vstopni strani klikni Prijava.
 
-    * Vnesi uporabniško ime in geslo.
+    - Vnesi uporabniško ime in geslo.
 
-    * Če še nimaš računa, klikni Registracija in sledi postopku.
+    - Če še nimaš računa, klikni Registracija in sledi postopku.
 
 ## 3. Uporaba funkcij
 
