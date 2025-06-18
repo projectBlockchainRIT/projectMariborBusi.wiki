@@ -27,10 +27,9 @@ Ta navodila so namenjena upravitelju, ki skrbi za vzdrževanje baze podatkov in 
 
 Najprej si prenesi (kloniraj) GitLab projekt:
 
-git clone https://gitlab.com/projectBlockchainRIT/projectMariborBusi.git
-cd projectMariborBusi
+`git clone https://gitlab.com/projectBlockchainRIT/projectMariborBusi.git`
+`cd projectMariborBusi`
 
-⸻
 ## 2. Zagon podatkovne baze (PostgreSQL) z Dockerjem
 
 Premakni se v mapo spletnoProgramiranje, kjer se nahaja docker-compose.yml:
