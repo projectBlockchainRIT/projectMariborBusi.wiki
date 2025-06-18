@@ -38,9 +38,9 @@ Rešitev vključuje:
 - **Geo podatki** – za prikaz v MapBox.
 
 ### Sistemske zahteve:
-- ✅ Vse aplikacije so dockerizirane z uporabo `docker-compose`.
-- ✅ Baza PostgreSQL teče znotraj mreže kontejnerjev.
-- ✅ Projektna struktura:
+- Vse aplikacije so dockerizirane z uporabo `docker-compose`.
+- Baza PostgreSQL teče znotraj mreže kontejnerjev.
+- Projektna struktura:
   - `SpletnoProgramiranje/`
     - `backend/` (Go)
     - `dashboard/` (React)
@@ -77,6 +77,7 @@ Vsa komunikacija poteka preko REST API klicev, vse storitve pa so dostopne znotr
 | Zamude/zasedenost | Simulirani in ročno dodani podatki. |
 | Upravljanje | Namizna aplikacija za vnos, urejanje in brisanje entitet. |
 | Prijava | Uporabniki se registrirajo in prijavijo preko spletne storitve. |
+| Podatkovna analitika | Prijavljeni uporabniki imajo možnost vpogleda v grafične prikaze podatkov iz baze. |
 
 ## 4. Zunanji vmesniki
 
@@ -88,10 +89,10 @@ Vsa komunikacija poteka preko REST API klicev, vse storitve pa so dostopne znotr
 
 ## 5. Ne-funkcionalne zahteve
 
-- ✅ Vse storitve so dockerizirane.
-- ✅ Sistem podpira razširljivost (dodajanje realnih senzorjev).
-- ✅ Modularna koda omogoča nadaljnji razvoj.
-- ✅ Backend ima avtomatsko generirano Swagger dokumentacijo.
+- Vse storitve so dockerizirane.
+- Sistem podpira razširljivost (dodajanje realnih senzorjev).
+- Modularna koda omogoča nadaljnji razvoj.
+- Backend ima avtomatsko generirano Swagger dokumentacijo.
 
 ## 6. Predpostavke in odvisnosti
 
