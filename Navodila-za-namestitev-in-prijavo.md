@@ -45,7 +45,7 @@ docker-compose up -d db
 
 Po zagonu bo PostgreSQL baza dostopna na vratih, definiranih v docker-compose.yml (privzeto 5432).
 
-🔧 3. Nastavitev povezave v Data Manager aplikaciji
+## 3. Nastavitev povezave v Data Manager aplikaciji
 
 Vrni se nazaj iz mape spletnoProgramiranje:
 ```
@@ -53,44 +53,37 @@ cd ..
 ```
 
 Premakni se v mapo z nastavitveno datoteko:
-
+```
 cd principiProgramskihJezikov/dataManagerApp/src/main/kotlin/db
-
+```
 
 Odpri datoteko DatabaseConnector.kt in posodobi povezavo z ustreznimi podatki:
-
+```
 val url = "jdbc:postgresql://localhost:5432/ime_baze"
 val user = "postgres"
 val password = "geslo"
+```
 
+Poskrbi, da se povezava ujema z nastavitvami v docker-compose.yml.
 
-📝 Poskrbi, da se povezava ujema z nastavitvami v docker-compose.yml.
-⸻
-🖥️ 4. Zagon Data Manager aplikacije
+## 4. Zagon Data Manager aplikacije
 
-Vrni se v glavno mapo aplikacije:
-
-cd ../../../../..
-
+Vrni se v glavno mapo aplikacije
+```
+cd ..
+```
 
 Zaženi aplikacijo z ukazom:
-
+```
 kotlinc -script ui/main.kt
+```
 
+Alternativno lahko uporabiš IDE (npr. IntelliJ IDEA), odpreš projekt in zaženeš main.kt.
 
-🔄 Alternativno lahko uporabiš IDE (npr. IntelliJ IDEA), odpreš projekt in zaženeš main.kt.
-⸻
-📂 5. Uporaba Data Manager aplikacije
+## 5. Uporaba Data Manager aplikacije
 
 Po zagonu se odpre namizna aplikacija, kjer lahko:
 
-- Pregleduješ in urejaš podatke v bazi.
-- Nalagaš podatke iz .json datotek.
-- Izvažaš in shranjuješ spremembe.
-⸻
-✅ Povzetek nalog upravitelja:
-
-- [x] Klonira projekt
-- [x] Zažene PostgreSQL bazo prek Dockerja
-- [x] Pravilno nastavi povezavo v DatabaseConnector.kt
-- [x] Zažene in uporablja Data Manager aplikacijo za urejanje podatkov
+* Pregleduješ in urejaš podatke v bazi.
+* Nalagaš podatke iz .json datotek.
+* Izvažaš in shranjuješ spremembe.
