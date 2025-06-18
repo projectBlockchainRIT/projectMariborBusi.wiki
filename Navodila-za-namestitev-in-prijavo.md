@@ -34,23 +34,23 @@ cd projectMariborBusi
 ## 2. Zagon podatkovne baze (PostgreSQL) z Dockerjem
 
 Premakni se v mapo spletnoProgramiranje, kjer se nahaja docker-compose.yml:
-
+```
 cd spletnoProgramiranje
-
+```
 
 Zaženi samo del z bazo podatkov:
-
+```
 docker-compose up -d db
+```
 
+Po zagonu bo PostgreSQL baza dostopna na vratih, definiranih v docker-compose.yml (privzeto 5432).
 
-✅ Po zagonu bo PostgreSQL baza dostopna na vratih, definiranih v docker-compose.yml (privzeto 5432).
-⸻
 🔧 3. Nastavitev povezave v Data Manager aplikaciji
 
 Vrni se nazaj iz mape spletnoProgramiranje:
-
+```
 cd ..
-
+```
 
 Premakni se v mapo z nastavitveno datoteko:
 
