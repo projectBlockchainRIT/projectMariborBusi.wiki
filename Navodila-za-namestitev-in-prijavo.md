@@ -123,3 +123,22 @@ Ko sta backend in baza zagnana, napolni bazo s podatki z uporabo skripte dataLoa
 ./dataLoader.sh
 ```
 Skripta bo uvozila vse potrebne začetne podatke v bazo PostgreSQL.
+
+## 4. Zagon uporabniškega vmesnika (frontend)
+
+Premakni se v mapo dashboard, kjer se nahaja frontend aplikacija:
+```
+cd ../dashboard
+```
+Namesti vse potrebne odvisnosti:
+
+```
+npm install
+```
+
+Zaženi razvojni strežnik:
+
+```
+npm run dev
+```
+Aplikacija bo dostopna na http://localhost:5173 ali ustreznem portu.
