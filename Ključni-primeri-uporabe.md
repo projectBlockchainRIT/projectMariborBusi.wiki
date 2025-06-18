@@ -1,4 +1,4 @@
-# 3. Ključni primeri uporabe
+# Uporabniški primeri
 
 V nadaljevanju je predstavljenih pet najpogostejših načinov uporabe sistema *M-busi*, ki omogočajo uporabnikom interakcijo z digitalnim dvojčkom mestnega avtobusnega sistema. Vsak primer je strukturiran kot tutorial: vključuje cilj uporabnika, postopke uporabe ter rezultat.
 
