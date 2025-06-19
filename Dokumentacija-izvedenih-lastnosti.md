@@ -57,9 +57,9 @@ Upravitelj zažene aplikacijo, izpolni obrazec za novo postajo in klikne »Dodaj
 ...
 
 ---
-# sistemske administracije
+# Sistemske administracije
 
-## 1. Feature: <dummy>
+## 1. Feature: <Adrian = dummy>
 
 **Namen implementacije**:  
 ...
