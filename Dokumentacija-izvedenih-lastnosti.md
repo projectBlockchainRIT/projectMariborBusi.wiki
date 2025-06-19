@@ -1,30 +1,27 @@
 # Prevajanje programskih jezikov
 
-## 1. Feature: Domensko specifični jezik
+## 1. Feature: leksikalni analizator
 
 **Namen implementacije**:  
-Omogočiti razvijalcem s pomočjo domensko specifičnega jezika risati linije in različne ostale entite potrebne za risanje mesta in avtobusnih linij
+Omogočiti razčlenjevanje vhodnega besedilnega opisa mesta v osnovne gradnike jezika (tokene), kot so ključne besede, identifikatorji, številke in simboli.
 
 **Način implementacije**:  
 
-   * Leksikalni analizator: Razvit analizator, ki vhodni besedilni opis infrastrukture pretvori v tokene.
+* Uporaba determinističnega končnega avtomata za razpoznavanje različnih vrst tokenov (ključne besede, koordinate, številke, identifikatorji).
 
-   * Skladenjski (sintaktični) analizator: Na osnovi tokenov gradi abstraktno sintaktično drevo (AST) glede na definirano slovnico jezika.
+* Definicija pravil za bele znake, komentarje in napake.
 
-   * AST struktura: Oblikovana podatkovna struktura za reprezentacijo različnih elementov infrastrukture (ceste, zgradbe, avtobusne postaje, linije...).
-
-   * ASTtoGeoJsonConverter: Implementiran pretvornik, ki AST pretvori v GeoJSON format za nadaljnjo vizualizacijo ali prostorske analize.
-
-   * Prostorske funkcije:
-
-        * Preverjanje ali se avtobusna postaja dotika določene avtobusne linije.
-
-        * Iskanje najbližje avtobusne postaje glede na določeno točko.
-
-        * Poizvedba vseh avtobusnih postaj znotraj določenega radija od dane koordinate.
+* Generiranje tokenov s podatki o tipu, vrednosti in lokaciji (vrstica/stolpec) za potrebe nadaljnje obdelave.   
 
 **Uporaba**:  
-Razvijalec napiše kodo s katero lahko na zemljevidu nariše različne entitete.
+Primeri tokenov, ki jih lahko prebere: 
+* BUILDING, ROAD, LINE, STATION
+
+* Koordinata: (x, y)
+
+* Številka: 5.0
+
+* Identifikator: MainStreet
 
 ---
 # Principi programskih jezikov
