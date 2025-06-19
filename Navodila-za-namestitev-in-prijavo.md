@@ -25,7 +25,7 @@ Ta navodila so namenjena upravitelju, ki skrbi za vzdrževanje baze podatkov in 
 
 ## 1. Kloniranje repozitorija
 
-Najprej si prenesi (kloniraj) GitLab projekt:
+Najprej si prenesi (kloniraj) GitHub projekt:
 ```
 git clone https://gitlab.com/projectBlockchainRIT/projectMariborBusi.git
 cd projectMariborBusi
@@ -96,7 +96,7 @@ Ta navodila so namenjena **razvijalcu**, ki želi zagnati celoten sistem lokalno
 
 ## 1. Kloniranje repozitorija
 
-Najprej kloniraj projekt iz GitLaba:
+Najprej kloniraj projekt iz GitHuba:
 
 ```
 git clone https://gitlab.com/projectBlockchainRIT/projectMariborBusi.git
