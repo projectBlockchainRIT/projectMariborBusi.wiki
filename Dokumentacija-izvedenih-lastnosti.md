@@ -23,6 +23,47 @@ Primeri tokenov, ki jih lahko prebere:
 
 * Identifikator: MainStreet
 
+
+# 2. Feature: Sintaktični analizator
+
+**Namen implementacije**:  
+Na osnovi vhodnih tokenov konstruirati abstraktno sintaktično drevo (AST), ki predstavlja logično strukturo in hierarhijo entitet v mestu.
+
+**Način implementacije**:  
+* Implementacija rekurzivnega spustnega parserja skladno z ročno definirano slovnico DSL-ja.
+
+* Slovnica podpira opis cest, zgradb, avtobusnih postaj in linij z definicijami.
+
+* Ob odkritju sintaktičnih napak se generirajo ustrezna poročila z lokacijo in opisom napake.
+
+**Uporaba**:  
+AST sestavljen iz vozlišč različnih tipov: BuildingNode, RoadNode, StationNode, LineNode, itd.
+
+## 3. Feature: Semantični analizator
+
+**Namen implementacije**:  
+Preveriti smiselnost in skladnost definicij v DSL-ju ter pripraviti AST za nadaljnjo prostorsko obdelavo in vizualizacijo.
+
+**Način implementacije**:  
+* Validacija referenc (npr. vsaka postaja uporabljena v liniji mora biti definirana).
+
+* Preverjanje veljavnosti koordinat in podvojenih imen entitet.
+
+* Implementacija dodatnih prostorskih analiz:
+
+    * Ali se avtobusna postaja dotika določene linije.
+
+    * Iskanje najbližje avtobusne postaje glede na neko točko.
+
+    * Pridobitev vseh postaj znotraj določenega radija.
+
+* Po semantični validaciji se AST prenese v GeoJSON format prek ASTtoGeoJsonConverter za uporabo v zemljevidih ali nadaljnjih analizah.
+
+**Uporaba**:  
+* Uporabnik napiše preprost DSL-skript za opis infrastrukture mesta.
+
+* Orodje samodejno preveri veljavnost in omogoči vizualizacijo oz. poizvedbe.
+
 ---
 # Principi programskih jezikov
 
