@@ -26,7 +26,7 @@ Razvijalec napiše kodo s katero lahko na zemljevidu nariše različne entitete.
 
 ---
 
-## ✅ Issue #2: Dodajanje novih postajališč prek DataManager aplikacije
+## Issue #2: Dodajanje novih postajališč prek DataManager aplikacije
 
 **Namen implementacije**:  
 Omogočiti upravitelju dodajanje novih avtobusnih postajališč prek grafičnega vmesnika.
@@ -41,7 +41,7 @@ Upravitelj zažene aplikacijo, izpolni obrazec za novo postajo in klikne »Dodaj
 
 ---
 
-## ✅ Issue #3: Avtentikacija uporabnika
+## Issue #3: Avtentikacija uporabnika
 
 **Namen implementacije**:  
 Zavarovati dostop do administrativnih funkcionalnosti in personalizirati uporabniško izkušnjo.
@@ -56,7 +56,7 @@ Uporabnik vnese e-pošto in geslo, prejme žeton in ima dostop do zaščitenih f
 
 ---
 
-## ✅ Issue #4: Nalaganje začetnih podatkov v bazo
+## Issue #4: Nalaganje začetnih podatkov v bazo
 
 **Namen implementacije**:  
 Zagotoviti začetne podatke za testiranje in uporabo sistema brez ročnega vnosa.
@@ -71,7 +71,7 @@ Po zagonu `docker-compose up`, se zažene `./dataLoader.sh` za inicializacijo po
 
 ---
 
-## ✅ Issue #5: Prikaz prihodov avtobusov na postajo
+## Issue #5: Prikaz prihodov avtobusov na postajo
 
 **Namen implementacije**:  
 Uporabniku prikazati realnočasovni ali simulirani prihod avtobusa na izbrano postajo.
