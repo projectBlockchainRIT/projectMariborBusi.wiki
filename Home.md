@@ -54,14 +54,6 @@ Rešitev vključuje:
   - **Disk**: vsaj 500 MB prostega prostora
   - **Internetna povezava** (potrebna za scraping podatkov z marprom.si)
 
-## 1.4 Tehnična struktura projekta
-
-- Vse aplikacije so zagnane znotraj **Docker okolja** preko `docker-compose`
-- **PostgreSQL** baza deluje znotraj izoliranega kontejnerskega omrežja
-- Koda projekta je organizirana v naslednjo strukturo:
-
-
-
 ### Tehnična struktura projekta:
 - Vse aplikacije so dockerizirane z uporabo `docker-compose`.
 - Baza PostgreSQL teče znotraj mreže kontejnerjev.
