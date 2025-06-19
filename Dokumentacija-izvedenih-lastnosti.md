@@ -67,18 +67,68 @@ Preveriti smiselnost in skladnost definicij v DSL-ju ter pripraviti AST za nadal
 ---
 # Principi programskih jezikov
 
-## 1. Feature: Dodajanje novih postajališč prek DataManager aplikacije
+## Principi programskih jezikov
 
-**Namen implementacije**:  
-Omogočiti upravitelju dodajanje novih avtobusnih postajališč prek grafičnega vmesnika.
+### 1. **Add - Dodajanje novih postajališč**
 
-**Način implementacije**:  
-- DataManager aplikacija (desktop UI) uporablja Kotlin + Compose.
-- V datoteki `StationForm.kt` smo dodali obrazec za vnos imena, ID in koordinate postaje.
-- Ob kliku na gumb "Dodaj" se podatki serializirajo in pošljejo na backend API (`POST /api/stations`), ki jih shrani v bazo.
+**Namen implementacije:**  
+Omogočiti upravitelju ročno dodajanje novih avtobusnih postajališč prek uporabniškega grafičnega vmesnika.
 
-**Uporaba**:  
-Upravitelj zažene aplikacijo, izpolni obrazec za novo postajo in klikne »Dodaj«.
+**Način implementacije:**  
+- Funkcionalnost je implementirana v datoteki `AddStopForm.kt` z uporabo **Kotlin Compose**.
+- Obrazec vključuje polja za ime postaje, `stopId`, `lat` in `lon`.
+- Ob kliku na gumb »Dodaj« se vneseni podatki neposredno shranijo v **lokalno PostgreSQL bazo** z uporabo povezave JDBC (ni API vmesnika).
+
+**Uporaba:**  
+Upravitelj zažene DataManager aplikacijo, izpolni obrazec z ustreznimi podatki postajališča in klikne »Dodaj«, s čimer se nova postaja trajno shrani v bazo.
+
+---
+
+### 2. **List – Prikaz obstoječih entitet**
+
+**Namen implementacije:**  
+Omogočiti upravitelju pregled vseh entitet v bazi na enoten in pregleden način.
+
+**Način implementacije:**  
+- V stranskem meniju aplikacije se nahaja sekcija **List**.
+- Uporabnik lahko izbere eno od entitet: `Stops`, `Directions`, `Departures`, `Users`, `Lines`, `Routes`.
+- Glede na izbiro se v osrednjem delu aplikacije prikaže dinamično generirana tabela z vsemi pripadajočimi podatki iz baze.
+
+**Uporaba:**  
+Upravitelj klikne na "List" v meniju, izbere želeno entiteto, in aplikacija prikaže vse obstoječe zapise te vrste iz baze.
+
+---
+
+### 3. **Scraper – Uvoz podatkov**
+
+**Namen implementacije:**  
+Omogočiti avtomatiziran zajem podatkov s spletnega vira (Marprom) za polnjenje baze ali generiranje JSON datotek.
+
+**Način implementacije:**  
+- V stranskem meniju se nahaja možnost **Scraper**.
+- Po kliku se ponudita dve funkciji:
+  - **Scrape and save JSON file**: izvede scraping in shrani rezultat v `.json` datoteko.
+  - **Scrape and import to database**: izvede scraping in rezultat takoj uvozi v bazo (prek `jsonImporter` funkcij).
+- Uporaba temelji na lokalno definiranih scraping modulih v Kotlinu, brez zunanjih API-jev.
+
+**Uporaba:**  
+Upravitelj izbere "Scraper", nato klikne eno od možnosti za samodejno pridobivanje in shranjevanje podatkov.
+
+---
+
+### 4. **Generate – Generiranje entitet**
+
+**Namen implementacije:**  
+Omogočiti hitro testiranje ali inicializacijo sistema z lažnimi (fake) podatki za različne entitete.
+
+**Način implementacije:**  
+- V stranskem meniju se nahaja sekcija **Generate**.
+- Uporabnik izbere entiteto (npr. `User`, `Stop`, `Route`, `Direction`, `Departure`, `Line`).
+- Glede na izbiro se prikaže ustrezen obrazec z možnostjo vnosa parametrov (npr. število entitet, intervali, lokacije itd.).
+- Ob kliku na »Generiraj« se podatki tvorijo z uporabo faker funkcij in neposredno shranijo v bazo.
+
+**Uporaba:**  
+Uporabnik izbere "Generate", nastavi parametre za generiranje podatkov in klikne gumb, s čimer se vneseni podatki samodejno tvorijo in shranijo.
 
 ---
 # Spletno programiranje
