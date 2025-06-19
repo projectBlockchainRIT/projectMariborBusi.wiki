@@ -1,4 +1,4 @@
-# Uporabnik
+# Splošni uporabnik
 
 ## 1. Dostop do sistema
 
@@ -88,7 +88,7 @@ Po zagonu se odpre namizna aplikacija, kjer lahko:
 * Nalagaš podatke iz .json datotek.
 * Izvažaš in shranjuješ spremembe.
 
-# Navodila za razvijalca
+# Razvijalec
 
 Ta navodila so namenjena **razvijalcu**, ki želi zagnati celoten sistem lokalno za nadaljnji razvoj in testiranje.
 
