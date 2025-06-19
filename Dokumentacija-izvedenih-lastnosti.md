@@ -73,12 +73,12 @@ Preveriti smiselnost in skladnost definicij v DSL-ju ter pripraviti AST za nadal
 Omogočiti upravitelju ročno dodajanje novih avtobusnih postajališč prek uporabniškega grafičnega vmesnika.
 
 **Način implementacije:**  
-- Funkcionalnost je implementirana v datoteki `AddStopForm.kt` z uporabo **Kotlin Compose**.
-- Obrazec vključuje polja za ime postaje, `stopId`, `lat` in `lon`.
+- Funkcionalnost je implementirana v datoteki `Add"Entity_name"Form.kt` z uporabo **Kotlin Compose**.
+- Obrazec vključuje polja za vse parametre izbrane entitete.
 - Ob kliku na gumb »Dodaj« se vneseni podatki neposredno shranijo v **lokalno PostgreSQL bazo** z uporabo povezave JDBC (ni API vmesnika).
 
 **Uporaba:**  
-Upravitelj zažene DataManager aplikacijo, izpolni obrazec z ustreznimi podatki postajališča in klikne »Dodaj«, s čimer se nova postaja trajno shrani v bazo.
+Upravitelj zažene DataManager aplikacijo, izpolni obrazec z ustreznimi podatki postajališča in klikne »Dodaj«, s čimer se nova entiteta trajno shrani v bazo.
 
 ---
 
