@@ -45,16 +45,39 @@ Upravitelj zažene aplikacijo, izpolni obrazec za novo postajo in klikne »Dodaj
 ---
 # Spletno programiranje
 
-## 1. Feature: <nekaj>
+## 1. Feature: Sledenje lokaciji avtobusov v realnem času
 
 **Namen implementacije**:  
-...
+Omogočiti uporabnikom vpogled v trenutno lokacijo avtobusov na poti, da lahko načrtujejo potovanja bolj učinkovito in zmanjšajo čas čakanja.
 
 **Način implementacije**:  
-...
+Vzpostavljena WebSocket povezava s strežnikom (ws://40.68.198.73:8080/v1/estimate/simulate/), ki posreduje podatke o lokacijah avtobusov v realnem času. Vsak avtobus je prikazan kot interaktiven marker na zemljevidu z uporabo Mapbox GL JS knjižnice. Sistem uporablja [line_id] za identifikacijo poti.
 
 **Uporaba**:  
-...
+Uporabniki izberejo želeno linijo, nakar se na zemljevidu prikažejo vsi aktivni avtobusi na tej liniji s posodobitvami položaja v realnem času.
+
+## 2. Feature: Interaktivna mapa s postajami in linijami
+
+**Namen implementacije**:  
+Vizualizirati avtobusne poti in postaje za lažjo orientacijo in razumevanje omrežja javnega prevoza.
+
+**Način implementacije**:  
+Mapbox zemljevid z dodanimi podatkovnimi sloji za poti (polyline) in postaje (točke). Linije so različno obarvane za lažje razlikovanje. Podatki se pridobivajo preko API-ja (/v1/routes/ in /v1/routes/{line_id}/stations).
+
+**Uporaba**:  
+Uporabniki lahko izberejo linije v stranskem meniju, interaktivno raziskujejo postaje s klikom na markerje, ter dobijo dodatne informacije o voznih redih in linijah.
+
+## 3. Feature: Zasedenost avtobusov skozi čas
+
+**Namen implementacije**:  
+Prikazati zgodovinske podatke o zasedenosti avtobusov za boljše načrtovanje potovanj in izogibanje gneči.
+
+**Način implementacije**:  
+Sistem uporablja barvno kodirane podatke o zasedenosti na zemljevidu in grafe, ki prikazujejo zasedenost po urah za izbrani datum. Implementiran je tudi časovni drsnik za animacijo podatkov skozi dan.
+
+**Uporaba**:  
+Uporabniki lahko izberejo datum in linijo ter vidijo, kdaj so avtobusi običajno najbolj zasedeni. Transportni načrtovalci lahko te podatke uporabljajo za optimizacijo kapacitet.
+
 
 ---
 # Sistemske administracije
