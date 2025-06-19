@@ -1,14 +1,27 @@
-# 📄 Dokumentacija izvedenih lastnosti
-
-## ✅ Issue #1: Prikaz voznih linij na zemljevidu
+## Issue #1: Domensko specifični jezik
 
 **Namen implementacije**:  
-Omogočiti uporabniku vizualen pregled vseh avtobusnih linij v mestu Maribor, prikazanih na zemljevidu.
+Omogočiti razvijalcem s pomočjo domensko specifičnega jezika risati linije in različne ostale entite potrebne za risanje mesta in avtobusnih linij
 
 **Način implementacije**:  
-- Uporabili smo knjižnico Leaflet.js za prikaz zemljevida v frontend React aplikaciji (`dashboard/MapView.tsx`).
-- Podatke o linijah pridobimo z `GET` klicem na backend endpoint `/api/lines`, ki jih backend posreduje iz PostgreSQL baze.
-- Vsaka linija je prikazana kot `Polyline` komponenta z označenimi postajališči.
+
+   * Leksikalni analizator: Razvit analizator, ki vhodni besedilni opis infrastrukture pretvori v tokene.
+
+   * Skladenjski (sintaktični) analizator: Na osnovi tokenov gradi abstraktno sintaktično drevo (AST) glede na definirano slovnico jezika.
+
+   * AST struktura: Oblikovana podatkovna struktura za reprezentacijo različnih elementov infrastrukture (ceste, zgradbe, avtobusne postaje, linije...).
+
+   * ASTtoGeoJsonConverter: Implementiran pretvornik, ki AST pretvori v GeoJSON format za nadaljnjo vizualizacijo ali prostorske analize.
+
+   * Prostorske funkcije:
+
+        Preverjanje ali se avtobusna postaja dotika določene avtobusne linije.
+
+        Iskanje najbližje avtobusne postaje glede na določeno točko.
+
+        Poizvedba vseh avtobusnih postaj znotraj določenega radija od dane koordinate.
+
+Ta epik zajema temeljne funkcionalnosti za razumevanje in interpretacijo infrastrukturnega jezika ter omogoča prostorsko analitiko nad opisanimi podatki.
 
 **Uporaba**:  
 Uporabnik odpre dashboard, kjer se avtomatsko naložijo vse linije in prikažejo na interaktivnem zemljevidu.
