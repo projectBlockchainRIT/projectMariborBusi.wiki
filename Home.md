@@ -49,7 +49,7 @@ Rešitev vključuje:
   - Windows (prek WSL 2)
 
 - Priporočeni sistemski viri:
-  - **CPU**: 2 ali več jedi
+  - **CPU**: 2 jedri ali več
   - **RAM**: 2 GB ali več
   - **Disk**: 5 GB prostega prostora ali več
   - **Internetna povezava** (potrebna za scraping podatkov z marprom.si)
