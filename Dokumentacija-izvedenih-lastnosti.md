@@ -1,6 +1,6 @@
 # Prevajanje programskih jezikov
 
-## Issue #1: Domensko specifični jezik
+## 1. Feature: Domensko specifični jezik
 
 **Namen implementacije**:  
 Omogočiti razvijalcem s pomočjo domensko specifičnega jezika risati linije in različne ostale entite potrebne za risanje mesta in avtobusnih linij
@@ -29,7 +29,7 @@ Razvijalec napiše kodo s katero lahko na zemljevidu nariše različne entitete.
 ---
 # Principi programskih jezikov
 
-## Issue #2: Dodajanje novih postajališč prek DataManager aplikacije
+## 1. Feature: Dodajanje novih postajališč prek DataManager aplikacije
 
 **Namen implementacije**:  
 Omogočiti upravitelju dodajanje novih avtobusnih postajališč prek grafičnega vmesnika.
@@ -45,49 +45,28 @@ Upravitelj zažene aplikacijo, izpolni obrazec za novo postajo in klikne »Dodaj
 ---
 # Spletno programiranje
 
-## Issue #3: Avtentikacija uporabnika
+## 1. Feature: <nekaj>
 
 **Namen implementacije**:  
-Zavarovati dostop do administrativnih funkcionalnosti in personalizirati uporabniško izkušnjo.
+...
 
 **Način implementacije**:  
-- Backend uporablja JWT (JSON Web Tokens) za preverjanje identitete uporabnikov.
-- Uporabnik se prijavi z obrazcem (`Login.tsx`), kjer se podatki pošljejo na `/api/auth/login`.
-- Backend vrne JWT, ki se shrani v localStorage in uporablja za avtentikacijo nadaljnjih klicev.
+...
 
 **Uporaba**:  
-Uporabnik vnese e-pošto in geslo, prejme žeton in ima dostop do zaščitenih funkcij.
+...
 
 ---
 # sistemske administracije
 
-## Issue #4: Nalaganje začetnih podatkov v bazo
+## 1. Feature: <dummy>
 
 **Namen implementacije**:  
-Zagotoviti začetne podatke za testiranje in uporabo sistema brez ročnega vnosa.
+...
 
 **Način implementacije**:  
-- Bash skripta `dataLoader.sh` v mapi `spletnoProgramiranje/` izvede SQL ukaze in API klice za polnjenje baze.
-- Podatki vključujejo postajališča, linije in razporede, definirane v `json/` in `sql/` datotekah.
-- Skripta se zažene po vzpostavitvi baze prek Dockerja.
+...
 
 **Uporaba**:  
-Po zagonu `docker-compose up`, se zažene `./dataLoader.sh` za inicializacijo podatkov.
-
----
-
-## Issue #5: Prikaz prihodov avtobusov na postajo
-
-**Namen implementacije**:  
-Uporabniku prikazati realnočasovni ali simulirani prihod avtobusa na izbrano postajo.
-
-**Način implementacije**:  
-- Backend omogoča pridobivanje prihajajočih voženj preko `/api/arrivals?station_id=ID`.
-- Frontend uporablja `useEffect` hook za osveževanje podatkov vsakih 30 sekund.
-- Vmesnik prikazuje ime linije, predvideni čas prihoda in cilj.
-
-**Uporaba**:  
-Uporabnik klikne postajo na zemljevidu in dobi seznam prihodov v realnem času.
-
----
+...
 
