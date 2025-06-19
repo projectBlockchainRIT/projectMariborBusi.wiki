@@ -67,9 +67,7 @@ Preveriti smiselnost in skladnost definicij v DSL-ju ter pripraviti AST za nadal
 ---
 # Principi programskih jezikov
 
-## Principi programskih jezikov
-
-### 1. **Add - Dodajanje novih postajališč**
+## 1. **Add - Dodajanje novih postajališč**
 
 **Namen implementacije:**  
 Omogočiti upravitelju ročno dodajanje novih avtobusnih postajališč prek uporabniškega grafičnega vmesnika.
@@ -84,7 +82,7 @@ Upravitelj zažene DataManager aplikacijo, izpolni obrazec z ustreznimi podatki 
 
 ---
 
-### 2. **List – Prikaz obstoječih entitet**
+## 2. **List – Prikaz obstoječih entitet**
 
 **Namen implementacije:**  
 Omogočiti upravitelju pregled vseh entitet v bazi na enoten in pregleden način.
@@ -99,7 +97,7 @@ Upravitelj klikne na "List" v meniju, izbere želeno entiteto, in aplikacija pri
 
 ---
 
-### 3. **Scraper – Uvoz podatkov**
+## 3. **Scraper – Uvoz podatkov**
 
 **Namen implementacije:**  
 Omogočiti avtomatiziran zajem podatkov s spletnega vira (Marprom) za polnjenje baze ali generiranje JSON datotek.
@@ -116,7 +114,7 @@ Upravitelj izbere "Scraper", nato klikne eno od možnosti za samodejno pridobiva
 
 ---
 
-### 4. **Generate – Generiranje entitet**
+## 4. **Generate – Generiranje entitet**
 
 **Namen implementacije:**  
 Omogočiti hitro testiranje ali inicializacijo sistema z lažnimi (fake) podatki za različne entitete.
