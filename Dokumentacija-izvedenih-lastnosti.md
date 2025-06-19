@@ -15,16 +15,14 @@ Omogočiti razvijalcem s pomočjo domensko specifičnega jezika risati linije in
 
    * Prostorske funkcije:
 
-        Preverjanje ali se avtobusna postaja dotika določene avtobusne linije.
+        * Preverjanje ali se avtobusna postaja dotika določene avtobusne linije.
 
-        Iskanje najbližje avtobusne postaje glede na določeno točko.
+        * Iskanje najbližje avtobusne postaje glede na določeno točko.
 
-        Poizvedba vseh avtobusnih postaj znotraj določenega radija od dane koordinate.
-
-Ta epik zajema temeljne funkcionalnosti za razumevanje in interpretacijo infrastrukturnega jezika ter omogoča prostorsko analitiko nad opisanimi podatki.
+        * Poizvedba vseh avtobusnih postaj znotraj določenega radija od dane koordinate.
 
 **Uporaba**:  
-Uporabnik odpre dashboard, kjer se avtomatsko naložijo vse linije in prikažejo na interaktivnem zemljevidu.
+Razvijalec napiše kodo s katero lahko na zemljevidu nariše različne entitete.
 
 ---
 
