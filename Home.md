@@ -37,7 +37,32 @@ Rešitev vključuje:
 - **User** – za prijavo in personalizacijo.
 - **Geo podatki** – za prikaz v MapBox.
 
-### Sistemske zahteve:
+### Sistemske zahteve
+
+- Nameščena orodja:
+  - **Docker** (različica ≥ 20.10)
+  - **Docker Compose**
+
+- Podprti operacijski sistemi:
+  - Linux
+  - macOS
+  - Windows (prek WSL 2)
+
+- Priporočeni sistemski viri:
+  - **CPU**: vsaj 2 jedri
+  - **RAM**: vsaj 4 GB
+  - **Disk**: vsaj 500 MB prostega prostora
+  - **Internetna povezava** (potrebna za scraping podatkov z marprom.si)
+
+## 1.4 Tehnična struktura projekta
+
+- Vse aplikacije so zagnane znotraj **Docker okolja** preko `docker-compose`
+- **PostgreSQL** baza deluje znotraj izoliranega kontejnerskega omrežja
+- Koda projekta je organizirana v naslednjo strukturo:
+
+
+
+### Tehnična struktura projekta:
 - Vse aplikacije so dockerizirane z uporabo `docker-compose`.
 - Baza PostgreSQL teče znotraj mreže kontejnerjev.
 - Projektna struktura:
