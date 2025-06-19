@@ -1,3 +1,5 @@
+# Prevajanje programskih jezikov
+
 ## Issue #1: Domensko specifični jezik
 
 **Namen implementacije**:  
@@ -25,6 +27,7 @@ Omogočiti razvijalcem s pomočjo domensko specifičnega jezika risati linije in
 Razvijalec napiše kodo s katero lahko na zemljevidu nariše različne entitete.
 
 ---
+# Principi programskih jezikov
 
 ## Issue #2: Dodajanje novih postajališč prek DataManager aplikacije
 
@@ -40,6 +43,7 @@ Omogočiti upravitelju dodajanje novih avtobusnih postajališč prek grafičnega
 Upravitelj zažene aplikacijo, izpolni obrazec za novo postajo in klikne »Dodaj«.
 
 ---
+# Spletno programiranje
 
 ## Issue #3: Avtentikacija uporabnika
 
@@ -55,6 +59,7 @@ Zavarovati dostop do administrativnih funkcionalnosti in personalizirati uporabn
 Uporabnik vnese e-pošto in geslo, prejme žeton in ima dostop do zaščitenih funkcij.
 
 ---
+# sistemske administracije
 
 ## Issue #4: Nalaganje začetnih podatkov v bazo
 
