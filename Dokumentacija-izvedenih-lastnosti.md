@@ -78,6 +78,28 @@ Sistem uporablja barvno kodirane podatke o zasedenosti na zemljevidu in grafe, k
 **Uporaba**:  
 Uporabniki lahko izberejo datum in linijo ter vidijo, kdaj so avtobusi običajno najbolj zasedeni. Transportni načrtovalci lahko te podatke uporabljajo za optimizacijo kapacitet.
 
+## 4. Feature: Analitika potnikov
+
+**Namen implementacije**:  
+Zagotoviti vpogled v vzorce potovanj potnikov za optimizacijo storitev in načrtovanje virov.
+
+**Način implementacije**:  
+[PassengerDensityGraph.tsx] prikazuje grafe gostote potnikov po urah za izbrane linije. Podatki se pridobivajo preko API-ja z uporabo [line_id] za identifikacijo linij.
+
+**Uporaba**:  
+Upravljavci lahko analizirajo vzorce uporabe po dnevih, urah in linijah za boljše načrtovanje voznih redov in alokacijo vozil.
+
+
+## 5. Feature: Sistem za zamude
+
+**Namen implementacije**:  
+Spremljanje zamud v realnem času in omogočanje uporabnikom, da poročajo o zamudah.
+
+**Način implementacije**:  
+[DelaysController.tsx] omogoča uporabnikom z računom prijavo zamud na določenih postajah. Sistem uporablja [line_id] za pravilno identifikacijo linij in združuje podatke o zamudah za prikaz problematičnih območij na zemljevidu.
+
+**Uporaba**:  
+Uporabniki lahko vidijo, kje prihaja do zamud, ter sami prispevajo podatke o zamudah, kar izboljšuje natančnost in ažurnost informacij za vse uporabnike sistema.
 
 ---
 # Sistemske administracije
