@@ -24,7 +24,7 @@ Primeri tokenov, ki jih lahko prebere:
 * Identifikator: MainStreet
 
 
-# 2. Feature: Sintaktični analizator
+## 2. Feature: Sintaktični analizator
 
 **Namen implementacije**:  
 Na osnovi vhodnih tokenov konstruirati abstraktno sintaktično drevo (AST), ki predstavlja logično strukturo in hierarhijo entitet v mestu.
