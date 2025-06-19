@@ -73,11 +73,12 @@ Nova postaja je zapisana v bazo in postane vidna v vseh povezanih prikazih (zeml
 Uvoziti najnovejše podatke o linijah, postajah in voznih redih s spletne strani Marprom.
 
 **Koraki izvedbe:**  
-1. V stranskem meniju izbere "Scraper".
-2. Nato izbere možnost "Scrape and direct import".
-3. Klikne gumb "Poženi scraper in importaj v bazo".
-4. Sistem prikaže animacijo "Čakaj . . .", vsi gumbi se onemogočijo.
-5. Po zaključku se prikaže ustrezno sporočilo (uspeh ali napaka).
+1. V DatabaseConnector.kt preveri a je povezava nastavljena na pravilno podatkovno bazo.
+2. Uporabnik požene aplikacijo in v stranskem meniju izbere "Scraper".
+3. Nato izbere možnost "Scrape and direct import".
+4. Klikne gumb "Poženi scraper in importaj v bazo".
+5. Sistem prikaže animacijo "Čakaj . . .", vsi gumbi se onemogočijo.
+6. Po zaključku se prikaže ustrezno sporočilo (uspeh ali napaka).
 
 **Rezultat:**  
 Podatki (linije, postaje, vozni redi) so osveženi v bazi PostgreSQL, brez potrebe po ročni obdelavi datotek.
