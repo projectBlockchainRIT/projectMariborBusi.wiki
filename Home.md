@@ -105,7 +105,7 @@ Vsa komunikacija poteka preko REST API klicev, vse storitve pa so dostopne znotr
 | Mapbox | JS SDK | Interaktivni prikaz podatkov na zemljevidu. |
 | PostgreSQL | DB | Relacijska baza za shranjevanje podatkov. |
 
-## 5. Ne-funkcionalne zahteve
+## 5. Dodatne zahteve
 
 - Vse storitve so dockerizirane.
 - Sistem podpira razširljivost (dodajanje realnih senzorjev).
