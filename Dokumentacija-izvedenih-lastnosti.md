@@ -190,14 +190,50 @@ Uporabniki lahko vidijo, kje prihaja do zamud, ter sami prispevajo podatke o zam
 ---
 # Sistemske administracije
 
-## 1. Feature: <Adrian = dummy>
+## 1. Feature: Gostovanje na Azure strežniku
 
 **Namen implementacije**:  
-...
+Omogočanje razpoložljivosti, skalabilnosti in zanesljivosti spletne aplikacije z uporabo infrastrukture Microsoft Azure. Zagotavljanje javne dostopnosti in enostavnega upravljanja.
 
 **Način implementacije**:  
-...
+Vzpostavitev in konfiguracija virtualne naprave preko spletne storitve Azure. 
 
 **Uporaba**:  
-...
+Kot administrator se lahko s pomočjo SSH prijavim na strežnik, nakar pa lahko upravljam s trenutno aktivnimi Docker "containerji", s požarnim zidom, podatkovno bazo itd.
+Uporabniki lahko preko javnega naslova dostopajo do spletne aplikacije.   
 
+## 2. Feature: Namestitev storitev v okolju Docker
+
+**Namen implementacije**:  
+Poenostavitev postavitve, zagotavljanja prenosljivosti in izolacije storitev in njihovih odvisnosti. Omogoča hitrejšo in bolj zanesljivo namestitev v različnih okoljih (razvoj, testiranje, produkcija), zmanjšuje konflikte med knjižnicami in zagotavlja konsistentno delovanje.
+
+**Način implementacije**:  
+Uporaba Dockerfile-ov za definicijo slik aplikacij, ki vključujejo kodo, sistemska orodja, knjižnice in odvisnosti. 
+Slike se pošljejo na javni repozitorij na spletni storitvi Docker Hub.
+Enotno in avtomatiziramo grajenje ter zaganjane slik s pomočjo Docker Compose, kjer se definirajo storitve in se lahko poljubno zaganjajo.
+
+**Uporaba**:  
+Kot administrator najprej zagotovim, da imam nameščene najnovejše slike željenih storitev. Za tem zaženem Docker Compose datoteko, kjer so definirana pravila, vrstni red ter način zaganjanja definiranih storitev.
+
+## 3. Feature: Avtomatsko testiranje kode s pomočjo GitHub Actions
+
+**Namen implementacije**:  
+Zagotoviti neko kakovost kode, zgodnje odkrivanje napak in pospešitev razvojnega cikla. Avtomatizacija testiranja zmanjšuje tveganje za napake in omogoča razvijalcem, da se osredotočijo na pisanje nove kode.
+
+
+**Način implementacije**:  
+V repozitoriju je dodana konfiguracijska datoteka YAML, ki definira "workflow". Ta "workflow" določa sprožilce (npr. potisk kode, odprtje zahteve za združitev), korake za postavitev okolja, namestitev odvisnosti, izvajanje testov ter generiranje poročil. GitHub Actions nato samodejno zažene ta workflow na vnaprej določenih strežnikih ob vsakem sprožilcu.
+
+**Uporaba**:  
+Razvijalec postisne kodo v GitHub repozitorij. GitHub Actions samodejno zažene teste in obvesti razvijalce o rezultatih. V primeru neuspešnih testov lahko razvijalci hitro identificirajo in odpravijo napake. 
+
+## 4. Feature: Sprotna integracija s pomočjo "Webhookov"
+
+**Namen implementacije**:  
+Omogočiti avtomatizirano komunikacijo med različnimi sistemi in sprožitev dejanj v realnem času ob določenih dogodkih. S tem se pospeši pretok informacij in avtomatizirajo delovni procesi, kar zmanjšuje potrebo po ročnem posredovanju in izboljšuje odzivnost sistem.
+
+**Način implementacije**:  
+GitHub actions omogoča konfiguracijo webhook URL-ja. Ko se določen zgodi določen dogodek, sistem pošlje HTTP POST zahtevo na konfiguriran webhook URL. Ta zahteva običajno vsebuje JSON telo s podrobnostmi o dogodku. Ciljni sistem, v našem primeru naš Azure strežnik, sprejme to zahtevo in na podlagi vsebine ustrezno reagira.
+
+**Uporaba**:  
+Webhook je definiran s pomočjo skripte, ki je zagnana in neskončno teče na našen strežniku. Ob ustreznem HTTP zahtevku sproži avtomatizacijsko skripto na strežniku, ki prenese najnovejšo slike določenih storitev in jih zažene s pomočjo Dockerja. Vse to se zgodi brez potrebe posega administratorja.
