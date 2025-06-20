@@ -188,7 +188,7 @@ Spremljanje zamud v realnem času in omogočanje uporabnikom, da poročajo o zam
 Uporabniki lahko vidijo, kje prihaja do zamud, ter sami prispevajo podatke o zamudah, kar izboljšuje natančnost in ažurnost informacij za vse uporabnike sistema.
 
 ---
-# Sistemske administracije
+# Sistemska administracija
 
 ## 1. Feature: Gostovanje na Azure strežniku
 
