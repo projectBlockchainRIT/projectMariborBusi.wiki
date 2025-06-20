@@ -80,6 +80,7 @@ Rešitev vključuje:
 Sistem je sestavljen iz treh medsebojno povezanih komponent:
 
 - **Backend (Go)** – zagotavlja API in nadzor nad podatki.
+- **Podatkovna baza (PostgreSQL)** – zasnova podatkovnega modela in hranjenje podatkov.
 - **Frontend (React)** – vizualizira stanje sistema.
 - **Namizna aplikacija (Kotlin)** – omogoča urejanje baze in zajem podatkov.
 
